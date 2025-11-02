@@ -1,0 +1,21 @@
+[project]
+name = "yt-notes-mindmap"
+version = "0.1.0"
+description = "Create high-quality notes and a Mermaid mind map from any YouTube URL using Groq."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "streamlit",
+  "groq",
+  "youtube-transcript-api",
+  "yt-dlp",
+  "python-dotenv",   # optional: load .env automatically
+]
+
+[tool.uv]
+# optional niceties; remove if you don't want formatters
+dev-dependencies = ["ruff", "black"]
+
+[tool.uv.scripts]
+app = "streamlit run app.py"
+fmt = "black . && ruff check . --fix"

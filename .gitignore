@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.log
+
+# Envs & secrets
+.venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# yt-dlp artifacts (temp)
+*.m4a
+*.vtt
+yt_audio_*/
+yt_subs_*/
+
+# OS junk
+.DS_Store
+Thumbs.db
